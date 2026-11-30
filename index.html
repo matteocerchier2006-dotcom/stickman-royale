@@ -389,7 +389,7 @@ function step(dt){
   for(let s=0;s<2;s++)G.el[s]=Math.min(10,G.el[s]+dt/(G.t<60?1.4:2.8));
   for(const e of ents){
     if(e.hp<=0)continue;
-    e.hitT=Math.max(0,e.hitT-dt);
+    e.hitT=Math.max(0,e.hitT-dt);if(e.stuck){for(const a of e.stuck)a.life-=dt;e.stuck=e.stuck.filter(a=>a.life>0)}
     if(e.tower){
       e.atk=Math.max(0,(e.atk||0)-dt);if(!e.active)continue;
       e.cd-=dt;
@@ -466,7 +466,10 @@ function shoot(from,to,dmg,type,splash){
 function hit(t,dmg,team,src){
   if(t.hp<=0)return;
   t.hp-=dmg;t.hitT=.15;if(t.tower&&G.test&&G.god)t.hp=t.max;
-  if(src&&!t.tower&&t.sz<2){const dx=t.x-src.x,dy=t.y-src.y,L=Math.hypot(dx,dy)||1,k=4/t.sz;t.x=Math.max(8,Math.min(W-8,t.x+dx/L*k));t.y+=dy/L*k}
+  if(!t.tower){t.hitT=.24;const sx=src?src.x:t.x,dx=t.x-sx;t.lean=Math.abs(dx)>3?Math.sign(dx):-(t.face||1);
+    const fy=CARDS[t.key].fly?-22:-12*(t.sz||1);
+    fx.push({t:.16,x:t.x-(src?Math.sign(dx)*4:0),y:t.y+fy,type:'impact',team});
+    if(src&&src.type==='arrow'){(t.stuck||(t.stuck=[])).push({a:Math.atan2(t.y-src.y,t.x-src.x)+(Math.random()-.5)*.3,ox:(Math.random()-.5)*4,oy:fy+(Math.random()-.5)*6,life:1.1,team});if(t.stuck.length>3)t.stuck.shift()}}
   if(t.tower&&t.king)t.active=true;
   fx.push({t:.6,x:t.x+(Math.random()*10-5),y:t.y-20,type:'num',v:Math.round(dmg),team});
   if(t.hp<=0){
@@ -760,8 +763,14 @@ function draw(){
     const col=e.team?BLUE:RED,c=CARDS[e.key];
     const drop=e.born>0?-((e.born/.35)**2)*60:0;
     if(e.born>0){ctx.fillStyle='rgba(0,0,0,.12)';ctx.beginPath();ctx.ellipse(e.x,e.y,6*e.sz*(1-e.born/.35*.6),2*e.sz,0,0,7);ctx.fill()}
-    const tc=e.hitT>0?'#f0a020':col,sq=e.born<=0&&e.born>-1?1:1,sz=(e.sz||1)*(e.hitT>0?1.06:1)*sq,mv=e.born<=0;
-    drawUnit(e,e.y+drop,tc,sz,mv);
+    const sz=e.sz||1,mv=e.born<=0,by=e.y+drop;
+    const tilt=e.hitT>0?(e.lean||1)*.2/Math.max(1,sz*.8)*Math.sin(e.hitT/.24*Math.PI):0;
+    ctx.save();ctx.translate(e.x,by);ctx.rotate(tilt);ctx.translate(-e.x,-by);
+    drawUnit(e,by,col,sz,mv);
+    if(e.stuck)for(const a of e.stuck){ctx.save();ctx.globalAlpha=Math.min(1,a.life*2);ctx.translate(e.x+a.ox,by+a.oy);ctx.rotate(a.a);
+      ctx.strokeStyle='#8a5a2b';ctx.lineWidth=1.3;ctx.beginPath();ctx.moveTo(-1,0);ctx.lineTo(-8,0);ctx.stroke();
+      ctx.strokeStyle=a.team?BLUE:RED;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(-8,0);ctx.lineTo(-10,-2);ctx.moveTo(-8,0);ctx.lineTo(-10,2);ctx.stroke();ctx.restore()}
+    ctx.restore();
     bar(e.x,e.y-(c.fly?40:c.k==='sharpener'?28:c.k==='wizard'?42:c.k==='chicken'?38:c.k==='giant'?33:c.k==='catapult'?26:34)*e.sz,20*Math.max(1,e.sz*.8),e.hp/e.max,col,false);
   }
   for(const sp of spells){const k=sp.t,drop=k<.15?-(1-k/.15)*60:0,dx=k>.15&&k<.95?Math.sin(k*28)*14:0;
@@ -796,6 +805,8 @@ function draw(){
     else if(f.type==='shave'){ctx.globalAlpha=Math.min(1,f.t*2);ctx.strokeStyle='#c98a4b';ctx.lineWidth=2;ctx.beginPath();ctx.arc(f.x,f.y,3,f.rot,f.rot+3.5);ctx.stroke();ctx.strokeStyle=f.team?BLUE:RED;ctx.lineWidth=1;ctx.beginPath();ctx.arc(f.x,f.y,4,f.rot,f.rot+1.5);ctx.stroke()}
     else if(f.type==='crumb'){ctx.globalAlpha=Math.min(1,f.t*2);ctx.fillStyle='#e58aa0';ctx.fillRect(f.x-1.5,f.y-1.5,3,3)}
     else if(f.type==='erased'){ctx.globalAlpha=Math.min(.75,f.t);ctx.fillStyle='rgba(255,255,255,.9)';ctx.beginPath();ctx.ellipse(f.x,f.y,f.r,f.r*.6,0,0,7);ctx.fill();ctx.globalAlpha=Math.min(1,f.t*1.5);ctx.font='16px "Gochi Hand"';ctx.fillStyle='#c2557a';ctx.fillText('CANCELLATO!',f.x,f.y+5)}
+    else if(f.type==='impact'){const p=1-f.t/.16;ctx.globalAlpha=f.t/.16;ctx.strokeStyle=INK;ctx.lineWidth=1.2;ctx.beginPath();
+      for(let i=0;i<5;i++){const a=i/5*6.283+.4,r0=2+p*2,r1=4+p*5;ctx.moveTo(f.x+Math.cos(a)*r0,f.y+Math.sin(a)*r0);ctx.lineTo(f.x+Math.cos(a)*r1,f.y+Math.sin(a)*r1)}ctx.stroke()}
     else if(f.type==='slash'){ctx.globalAlpha=f.t/.2;ctx.strokeStyle=INK;ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(f.x,f.y,9,-.9,.9);ctx.stroke();ctx.beginPath();ctx.arc(f.x-2,f.y,6,-.7,.7);ctx.stroke()}
     else if(f.type==='debris'){ctx.globalAlpha=Math.min(1,f.t*2);ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.rot);ctx.fillStyle='#fff';ctx.strokeStyle=f.team?BLUE:RED;ctx.lineWidth=1.4;ctx.fillRect(-4,-3,8,6);ctx.strokeRect(-4,-3,8,6);ctx.restore()}
     else if(f.type==='feather'){ctx.globalAlpha=Math.min(1,f.t);ctx.save();ctx.translate(f.x,f.y);ctx.rotate(Math.sin(f.rot)*.8);ctx.fillStyle='#fff';ctx.strokeStyle=INK;ctx.lineWidth=.8;ctx.beginPath();ctx.ellipse(0,0,4.5,1.6,0,0,7);ctx.fill();ctx.stroke();ctx.restore()}
