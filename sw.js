@@ -1,6 +1,6 @@
 // Service worker di Stickman Royale: fa funzionare il gioco anche senza internet.
 // Quando cambi il gioco, aumenta il numero di VERSIONE così il telefono scarica la versione nuova.
-const VERSIONE = 'stickman-v13';
+const VERSIONE = 'stickman-v14';
 const FILE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -20,8 +20,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // Caratteri Google: prima dalla memoria, poi da internet
-  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+  // Caratteri Google e motore 3D (three.js): prima dalla memoria, poi da internet
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com' || url.hostname === 'cdnjs.cloudflare.com') {
     e.respondWith(caches.open(VERSIONE).then(async c => {
       const hit = await c.match(req);
       if (hit) return hit;

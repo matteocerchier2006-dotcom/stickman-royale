@@ -29,9 +29,13 @@ Alla fine c'è il racconto del ritorno a casa. Le tappe già superate si possono
 - **Mazzo**: scegli 6 carte tra quelle che si sono unite al viaggio.
 - Nella schermata del Viaggio c'è una "Modalità prova" che sblocca la tappa successiva.
 
-## Stile
+## Grafica 3D
 
-Stile cartoon da libro di fiabe: cielo e colline nei menu, campi di battaglia colorati per ogni tappa (prati, sentieri di terra, fiumi con le sponde, ponti di legno). Le Stickman Tower sono torri rotonde di pietra con stendardi; la torre del Re è un piccolo castello con due torrette dai tetti a punta. Tutti i personaggi (truppe, Re, capi nemici, Drago) sono disegnati in stile cartoon, con corpo, vestiti, mani, stivali, occhi, sopracciglia e armi dettagliate.
+Il campo di battaglia è una vera scena 3D (three.js r128): telecamera inclinata, luci e ombre, terreno della tappa, ponti di legno, alberi/rocce/palme/nuvole a seconda della tappa e torri di pietra 3D (torri rotonde con merli e stendardi, castello del Re con due torrette).
+
+Tutti i personaggi sono modelli 3D animati (camminata, attacco, colpi, morti con elmi e armi che volano via): Cavaliere, Mago, Vichingo, Arcieri, Squadrone, Bombarolo, Banda, Cavalpollo, Cavaliere corazzato, Gigante, Catapulta con carpentiere, Drago, il Re e i capi nemici. I vestiti hanno colori propri: le squadre si riconoscono dalla **barra della vita** (blu = tua, rossa = nemico). Le immagini delle carte sono rendering degli stessi modelli 3D.
+
+Se il telefono non riesce a caricare il 3D, il gioco passa da solo alla versione 2D cartoon.
 
 ## Aspetto dei personaggi
 
