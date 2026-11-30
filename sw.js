@@ -1,7 +1,7 @@
 // Service worker di Stickman Royale: fa funzionare il gioco anche senza internet.
 // Quando cambi il gioco, aumenta il numero di VERSIONE così il telefono scarica la versione nuova.
-const VERSIONE = 'stickman-v14';
-const FILE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const VERSIONE = 'stickman-v15';
+const FILE = ['./', 'index.html', 'babylon.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(FILE)).then(() => self.skipWaiting()));
@@ -20,8 +20,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // Caratteri Google e motore 3D (three.js): prima dalla memoria, poi da internet
-  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com' || url.hostname === 'cdnjs.cloudflare.com') {
+  // Caratteri Google e motore 3D (Babylon.js, file grande): prima dalla memoria, poi da internet
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com' || (url.origin === location.origin && url.pathname.endsWith('/babylon.js'))) {
     e.respondWith(caches.open(VERSIONE).then(async c => {
       const hit = await c.match(req);
       if (hit) return hit;

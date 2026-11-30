@@ -31,11 +31,23 @@ Alla fine c'è il racconto del ritorno a casa. Le tappe già superate si possono
 
 ## Grafica 3D
 
-Il campo di battaglia è una vera scena 3D (three.js r128): telecamera inclinata, luci e ombre, terreno della tappa, ponti di legno, alberi/rocce/palme/nuvole a seconda della tappa e torri di pietra 3D (torri rotonde con merli e stendardi, castello del Re con due torrette).
+Il campo di battaglia è una vera scena 3D fatta con il motore **Babylon.js** (il file `babylon.js` è nel repository, così il gioco non dipende da altri siti e funziona anche offline).
 
-Tutti i personaggi sono modelli 3D animati (camminata, attacco, colpi, morti con elmi e armi che volano via): Cavaliere, Mago, Vichingo, Arcieri, Squadrone, Bombarolo, Banda, Cavalpollo, Cavaliere corazzato, Gigante, Catapulta con carpentiere, Drago, il Re e i capi nemici. I vestiti hanno colori propri: le squadre si riconoscono dalla **barra della vita** (blu = tua, rossa = nemico). Le immagini delle carte sono rendering degli stessi modelli 3D.
+- **Telecamera** più vicina al campo, inclinata come nei giochi di carte e battaglie.
+- **Luci e ombre** morbide, bagliori sulle cose magiche (cristalli, fuoco, stelle).
+- **Paesaggio** diverso per ogni tappa: alberi tondi, abeti, pecore, palme, coralli, rocce di lava, nuvole e cristalli, con una cornice attorno al campo.
+- **Fiume** con l'acqua che scorre e i sassi sulle sponde; ponti di legno con i paletti.
+- **Torri** in stile cartoon: torri rotonde con il ballatoio di legno e gli stendardi, castello del Re con quattro torrette dal tetto colorato (blu le tue, rosse quelle nemiche).
 
-Se il telefono non riesce a caricare il 3D, il gioco passa da solo alla versione 2D cartoon.
+Tutti i personaggi sono modelli 3D in stile cartoon, con la testa grande, gli occhi grandi e le espressioni: Cavaliere, Mago, Vichingo, Arcieri, Squadrone, Bombarolo, Banda, Cavalpollo, Cavaliere corazzato, Gigante, Catapulta con carpentiere, Drago, il Re e i capi nemici. Sono più bassi delle torri. Le squadre si riconoscono dalla **barra della vita** (blu = tua, rossa = nemico). Le immagini delle carte sono rendering degli stessi modelli.
+
+Nelle **Impostazioni** puoi scegliere *Alta qualità* (ombre e bagliori) oppure *Più fluida* (per i telefoni che scattano). Se il telefono non riesce a caricare il 3D, il gioco passa da solo alla versione 2D cartoon.
+
+## Menu
+
+La schermata principale ha le **schede in basso**: Mazzo, Battaglia, Viaggio e Impostazioni. Si cambia scheda toccandola oppure scorrendo col dito a destra e a sinistra.
+
+Nelle **Impostazioni** ci sono il volume degli effetti sonori e della musica, la qualità della grafica, la modalità test e il pulsante per installare il gioco sul telefono.
 
 ## Aspetto dei personaggi
 
@@ -81,7 +93,7 @@ Le copie fanno salire di livello le carte (fino al livello 5): ogni livello dà 
 
 ## Modalità test
 
-Dal menu: **Modalità test (per trovare problemi)**. Un campo di prova dove:
+Dalla scheda **Impostazioni** → **Modalità test**. Un campo di prova dove:
 
 - metti qualsiasi carta (anche quelle bloccate) per la squadra **blu** o **rossa**, in qualsiasi punto;
 - accendi o spegni il **nemico automatico**, metti in **pausa**, vai **avanti di un passo** o cambi **velocità** (0.25x – 4x);
