@@ -1,6 +1,6 @@
 // Service worker di Stickman Royale: fa funzionare il gioco anche senza internet.
 // Quando cambi il gioco, aumenta il numero di VERSIONE così il telefono scarica la versione nuova.
-const VERSIONE = 'stickman-v11';
+const VERSIONE = 'stickman-v12';
 const FILE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {

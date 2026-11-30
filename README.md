@@ -29,6 +29,10 @@ Alla fine c'è il racconto del ritorno a casa. Le tappe già superate si possono
 - **Mazzo**: scegli 6 carte tra quelle che si sono unite al viaggio.
 - Nella schermata del Viaggio c'è una "Modalità prova" che sblocca la tappa successiva.
 
+## Stile
+
+Stile cartoon da libro di fiabe: cielo e colline nei menu, campi di battaglia colorati per ogni tappa (prati, sentieri di terra, fiumi con le sponde, ponti di legno) e torri di pietra con bandiere della squadra. Cavaliere, Mago, Vichingo e Arciere sono personaggi cartoon completi (corpo, vestiti, mani, stivali, occhi, sopracciglia, armi dettagliate); gli altri sono ancora stickman e verranno rifatti.
+
 ## Aspetto dei personaggi
 
 Ogni personaggio ha il suo colore della pelle, i capelli (corti, coda, ricci, afro, chignon, trecce, a spazzola), barba o baffi, lentiggini, occhialoni, corporatura e altezza. Negli Arcieri, nella Banda e nello Squadrone ogni omino è diverso. I vestiti (braccia e gambe) restano del colore della squadra.
@@ -95,4 +99,4 @@ Tutti gli effetti sonori sono generati dal gioco (nessun file audio). Si spengon
 
 Si apre a schermo intero e funziona anche senza internet. Quando aggiorni il gioco, aumenta `VERSIONE` in `sw.js`.
 
-Tutto il gioco è in un unico file `index.html`, senza librerie esterne (solo i font Google "Gochi Hand" e "Patrick Hand").
+Tutto il gioco è in un unico file `index.html`, senza librerie esterne (solo i font Google "Lilita One" e "Nunito").
