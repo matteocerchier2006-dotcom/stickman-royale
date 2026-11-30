@@ -9,20 +9,29 @@ Un gioco per telefono in stile Clash Royale, disegnato a penna su un quaderno a 
 - Ogni carta costa gocce d'**inchiostro**, che si ricarica da solo (più veloce nell'ultimo minuto).
 - Abbatti il **Re Stickman** nemico oppure fai più corone in 3 minuti.
 
-## Menu, mazzo e arene
+## Il Viaggio del Re
 
-- **Barattoli d'inchiostro** (al posto delle coppe): +30 se vinci, −15 se perdi, +5 se pareggi.
-- **Mazzo**: scegli 6 carte tra quelle sbloccate.
-- **Arene**: salendo di arena cambia il foglio, il nemico diventa più furbo e si sbloccano carte nuove.
+Il Re Stickman si è perso lontano dal suo regno e, guidato da un vecchio gufo con gli occhiali, deve attraversare sette terre per tornare a casa. Ogni tappa ha un paesaggio, un racconto e un avversario finale. Vincendo una tappa si apre la successiva e un nuovo alleato si unisce al viaggio.
 
-| Arena | Barattoli | Foglio | Sblocca |
+| Tappa | Paesaggio | Avversario | Si unisce al viaggio |
 |---|---|---|---|
-| 1 | 0 | Quaderno a quadretti | — |
-| 2 | 100 | Quaderno a righe (fiume di caffè) | Cavalpollo, Cavaliere corazzato |
-| 3 | 250 | Diario rosa (colla glitterata) | Catapulta, Drago |
-| 4 | 500 | Carta da pacchi | Nemico più furbo |
+| 1 | La Selva Smarrita: bosco buio, nebbia, torrente nero | Le Tre Bestie | Squadrone |
+| 2 | La Terra dei Giganti: colline, massi e pecore enormi | Il Gigante Pastore | Gigante |
+| 3 | L'Isola dell'Incantatrice: palme, fiori e un tè che trasforma in polli | L'Incantatrice | Cavalpollo |
+| 4 | Lo Stretto delle Voci: onde, scogli e un gorgo | La Regina delle Onde | Catapulta |
+| 5 | Le Spirali di Fuoco: cerchi che scendono, fiamme e lava | Il Signore delle Braci | Drago |
+| 6 | La Montagna dei Gradini: alba e terrazze | Il Guardiano della Soglia | Cavaliere corazzato |
+| 7 | I Cieli di Luce: cerchi dorati e stelle | Il Custode delle Stelle | — |
 
-I progressi restano salvati nel browser. Nella schermata Arene c'è una "Modalità prova" che regala 100 barattoli e un forziere pronto, per provare arene e forzieri.
+Alla fine c'è il racconto del ritorno a casa. Le tappe già superate si possono rigiocare dalla mappa del Viaggio.
+
+- **Barattoli d'inchiostro**: +30 se vinci, −15 se perdi, +5 se pareggi.
+- **Mazzo**: scegli 6 carte tra quelle che si sono unite al viaggio.
+- Nella schermata del Viaggio c'è una "Modalità prova" che sblocca la tappa successiva.
+
+## Aspetto dei personaggi
+
+Ogni personaggio ha il suo colore della pelle, i capelli (corti, coda, ricci, afro, chignon, trecce, a spazzola), barba o baffi, lentiggini, occhialoni, corporatura e altezza. Negli Arcieri, nella Banda e nello Squadrone ogni omino è diverso. I vestiti (braccia e gambe) restano del colore della squadra.
 
 ## Carte
 
@@ -33,12 +42,12 @@ I progressi restano salvati nel browser. Nella schermata Arene c'è una "Modalit
 | Vichingo | 4 | Elmo a corna, scudo rotondo e una grossa ascia |
 | Bombarolo | 4 | Lancia bombe che fanno danno ad area |
 | Banda | 4 | Quattro mini-stickman |
-| Cavalpollo | 4 | Stickman con la spada a cavallo di un pollo (Arena 2) |
+| Cavalpollo | 4 | Stickman con la spada a cavallo di un pollo  |
 | Squadrone | 5 | Quattro soldati con elmo e spada |
 | Mago | 5 | Palle magiche ad area ("ZAP!") |
-| Cavaliere corazzato | 5 | Armatura completa: subisce il 25% di danni in meno (Arena 2) |
-| Catapulta | 5 | Lancia sassi contro le torri (Arena 3) |
-| Drago | 5 | Vola sopra il fiume e sputa palle di fuoco ad area (Arena 3) |
+| Cavaliere corazzato | 5 | Armatura completa: subisce il 25% di danni in meno  |
+| Catapulta | 5 | Lancia sassi contro le torri  |
+| Drago | 5 | Vola sopra il fiume e sputa palle di fuoco ad area  |
 | Gigante | 6 | Enorme, con la clava: attacca solo le torri |
 
 ### Animazioni di morte
