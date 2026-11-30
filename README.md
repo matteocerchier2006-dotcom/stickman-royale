@@ -58,6 +58,18 @@ Vincendo una battaglia ricevi un forziere (se hai uno dei 4 spazi libero). Tocca
 
 Le copie fanno salire di livello le carte (fino al livello 5): ogni livello dà +10% di vita e danno. I tempi sono corti apposta per provare il gioco.
 
+## Modalità test
+
+Dal menu: **Modalità test (per trovare problemi)**. Un campo di prova dove:
+
+- metti qualsiasi carta (anche quelle bloccate) per la squadra **blu** o **rossa**, in qualsiasi punto;
+- accendi o spegni il **nemico automatico**, metti in **pausa**, vai **avanti di un passo** o cambi **velocità** (0.25x – 4x);
+- vedi i **raggi** di torri e truppe e le **linee dei bersagli** (chi sta mirando a chi);
+- tocchi una truppa o una torre per vederne **vita, stato, bersaglio, raggio e posizione**;
+- usi **inchiostro infinito**, **torri invincibili**, **ripara torri** e **pulisci campo**;
+- lanci i **test automatici** (carte, raggio delle torri, ponti, volanti, Gomma, Temperino, battaglia caotica di 90 secondi);
+- leggi il registro degli **errori** e lo copi con un tasto.
+
 ## Suoni
 
 Tutti gli effetti sonori sono generati dal gioco (nessun file audio). Si spengono con il pulsante dell'altoparlante nel menu.
