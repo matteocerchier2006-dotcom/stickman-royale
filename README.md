@@ -31,7 +31,7 @@ Alla fine c'è il racconto del ritorno a casa. Le tappe già superate si possono
 
 ## Stile
 
-Stile cartoon da libro di fiabe: cielo e colline nei menu, campi di battaglia colorati per ogni tappa (prati, sentieri di terra, fiumi con le sponde, ponti di legno) e torri di pietra con bandiere della squadra. Cavaliere, Mago, Vichingo e Arciere sono personaggi cartoon completi (corpo, vestiti, mani, stivali, occhi, sopracciglia, armi dettagliate); gli altri sono ancora stickman e verranno rifatti.
+Stile cartoon da libro di fiabe: cielo e colline nei menu, campi di battaglia colorati per ogni tappa (prati, sentieri di terra, fiumi con le sponde, ponti di legno). Le Stickman Tower sono torri rotonde di pietra con stendardi; la torre del Re è un piccolo castello con due torrette dai tetti a punta. Tutti i personaggi (truppe, Re, capi nemici, Drago) sono disegnati in stile cartoon, con corpo, vestiti, mani, stivali, occhi, sopracciglia e armi dettagliate.
 
 ## Aspetto dei personaggi
 
@@ -87,9 +87,9 @@ Dal menu: **Modalità test (per trovare problemi)**. Un campo di prova dove:
 - lanci i **test automatici** (carte, raggio delle torri, ponti, Drago, armatura, animazioni di morte, battaglia caotica di 90 secondi);
 - leggi il registro degli **errori** e lo copi con un tasto.
 
-## Suoni
+## Suoni e musica
 
-Tutti gli effetti sonori sono generati dal gioco (nessun file audio). Si spengono con il pulsante dell'altoparlante nel menu.
+Effetti sonori e musica sono generati dal gioco (nessun file audio). C'è una musica diversa per il menu e per ogni tappa. Nel menu ci sono due pulsanti: l'altoparlante spegne gli effetti, la nota spegne la musica.
 
 ## Installarlo sul telefono come app
 
