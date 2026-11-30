@@ -44,7 +44,7 @@ I progressi restano salvati nel browser. Nella schermata Arene c'è una "Modalit
 ## Torri
 
 - **Stickman Tower**: due per lato, con un arciere in cima.
-- **Re Stickman**: la torre centrale; il re dorme finché non viene attaccato o cade una sua torre.
+- **Re Stickman**: la torre centrale, con il re che tira frecce anche lui.
 
 ## Forzieri e livelli
 
