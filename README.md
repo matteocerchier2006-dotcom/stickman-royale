@@ -9,6 +9,21 @@ Un gioco per telefono in stile Clash Royale, disegnato a penna su un quaderno a 
 - Ogni carta costa gocce d'**inchiostro**, che si ricarica da solo (più veloce nell'ultimo minuto).
 - Abbatti il **Re Stickman** nemico oppure fai più corone in 3 minuti.
 
+## Menu, mazzo e arene
+
+- **Barattoli d'inchiostro** (al posto delle coppe): +30 se vinci, −15 se perdi, +5 se pareggi.
+- **Mazzo**: scegli 6 carte tra quelle sbloccate.
+- **Arene**: salendo di arena cambia il foglio, il nemico diventa più furbo e si sbloccano carte nuove.
+
+| Arena | Barattoli | Foglio | Sblocca |
+|---|---|---|---|
+| 1 | 0 | Quaderno a quadretti | — |
+| 2 | 100 | Quaderno a righe (fiume di caffè) | Cavalpollo |
+| 3 | 250 | Diario rosa (colla glitterata) | Catapulta |
+| 4 | 500 | Carta da pacchi | Nemico più furbo |
+
+I progressi restano salvati nel browser. Nella schermata Arene c'è una "Modalità prova" che regala 100 barattoli per provare le arene.
+
 ## Carte
 
 | Carta | Inchiostro | Cosa fa |

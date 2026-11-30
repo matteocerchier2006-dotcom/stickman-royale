@@ -72,6 +72,51 @@ canvas{display:block;touch-action:none}
 .btn{font:28px "Gochi Hand",cursive;padding:8px 34px;border:3px solid var(--ink);border-radius:14px 6px 16px 8px;background:var(--hi);color:var(--ink);box-shadow:0 5px 0 var(--ink);cursor:pointer;margin-top:12px;min-height:44px}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
 .small{font-size:14px;color:#666}
+
+.screen{background-color:#fbf8ef;justify-content:flex-start;overflow-y:auto;padding:18px 16px calc(24px + env(safe-area-inset-bottom));gap:2px}
+.screen h1{font-size:46px;margin:8px 0 2px}
+h2{font:34px/1.1 "Gochi Hand",cursive;margin:4px 0 6px}
+.jars{align-self:flex-end;display:flex;align-items:center;gap:6px;font:26px "Gochi Hand";background:#fff;border:2px solid var(--ink);border-radius:20px 10px 18px 12px;padding:2px 14px 2px 8px;box-shadow:0 3px 0 var(--ink)}
+.over .jar{width:22px;height:26px;display:block}
+.arenaCard{width:100%;max-width:340px;border:3px solid var(--ink);border-radius:14px 8px 16px 10px;overflow:hidden;background:#fff;margin:12px 0 4px;box-shadow:0 5px 0 var(--ink);text-align:left}
+.arenaCard .pic{height:130px}
+.arenaCard .info{padding:8px 12px 10px}
+.arenaCard b{font:24px "Gochi Hand"}
+.pic{position:relative}.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.prog{height:14px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#fff;margin:6px 0 2px}.prog i{display:block;height:100%;background:repeating-linear-gradient(-45deg,#22305e 0 6px,#33457f 6px 12px)}
+.btn.big{font-size:34px;padding:10px 48px;margin-top:14px}
+.row{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap;justify-content:center;align-items:center}
+.row .btn{margin-top:0}
+.btn2{font:24px "Gochi Hand",cursive;padding:6px 24px;border:3px solid var(--ink);border-radius:10px 16px 8px 14px;background:#fff;color:var(--ink);box-shadow:0 4px 0 var(--ink);min-height:44px;cursor:pointer}
+.btn2:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.mini{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;width:100%;max-width:340px;margin-top:16px}
+.mini div{position:relative;border:2px solid var(--ink);border-radius:6px 9px 6px 8px;background:#fff;aspect-ratio:3/4}
+.mini div.empty{border-style:dashed;background:transparent}
+.mini svg{width:100%;height:100%;display:block}
+.mini .cost{width:20px;height:20px;font-size:15px;line-height:20px;top:-7px;left:-6px}
+.cost{position:absolute;top:-8px;left:-8px;width:26px;height:26px;border-radius:50% 50% 50% 8px;background:#22305e;color:#fff;font:20px/26px "Gochi Hand";text-align:center;border:2px solid var(--ink)}
+.coll{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 10px;width:100%;max-width:420px;margin:8px 0 6px}
+.tile{position:relative;border:2.5px solid var(--ink);border-radius:8px 14px 9px 12px;background:#fff;padding:6px 4px 8px;display:flex;flex-direction:column;align-items:center;font:inherit;color:inherit;cursor:pointer;text-align:center}
+.tile svg{width:58px;height:62px}
+.tile .nm{font:19px/1.1 "Gochi Hand"}.tile .ds{font-size:13px;line-height:1.15;color:#444;margin-top:2px}.tile .st{font-size:12.5px;color:#777;margin-top:3px}
+.tile.in{background:var(--hi);box-shadow:0 4px 0 var(--ink)}
+.tile.in::after{content:"✓";position:absolute;top:0;right:6px;font:24px "Gochi Hand";color:#1f8a3b}
+.tile.lock{cursor:not-allowed}.tile.lock svg,.tile.lock .nm,.tile.lock .ds{opacity:.35;filter:grayscale(1)}
+.tile .lk{font-size:13px;color:#22305e;margin-top:3px}
+.tile.shake{animation:no .3s}
+@keyframes no{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.arenaList{display:flex;flex-direction:column;gap:12px;width:100%;max-width:380px;margin:8px 0}
+.arow{display:grid;grid-template-columns:100px minmax(0,1fr);border:2.5px solid var(--ink);border-radius:12px 8px 14px 9px;background:#fff;overflow:hidden;text-align:left}
+.arow .pic{min-height:100px}
+.arow.lock .pic{filter:grayscale(.8);opacity:.55}
+.arow .t{padding:8px 10px}
+.arow b{font:22px/1.1 "Gochi Hand"}
+.tag{display:inline-block;font-size:13px;padding:0 8px;border-radius:8px;border:1.5px solid #2c7a3f;color:#2c7a3f;background:#e9f6ec;margin-top:4px}
+.tag.lk{border-color:#888;color:#555;background:#eee}.tag.cur{border-color:var(--ink);color:var(--ink);background:var(--hi)}
+.cheat{margin-top:18px;background:none;border:0;font:14px "Patrick Hand";color:#777;text-decoration:underline;cursor:pointer;min-height:44px}
+.gain{display:flex;align-items:center;gap:8px;font:34px "Gochi Hand";margin:4px 0;animation:pop .6s .3s both}
+.over .gain .jar{width:30px;height:36px}
+.unlock{background:var(--hi);border:2px solid var(--ink);border-radius:10px 14px 9px 12px;padding:6px 14px;font-size:18px;animation:pop .6s .6s both}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -88,21 +133,34 @@ canvas{display:block;touch-action:none}
     <div class="hand" id="hand"></div>
   </div>
 
-  <div class="over" id="start">
+  <div class="over screen" id="menu">
+    <div class="jars"><span class="jarI"></span><b id="jars">0</b><span class="small">barattoli</span></div>
     <h1><span class="b">Stickman</span> <span class="r">Royale</span></h1>
-    <svg viewBox="0 0 220 130" aria-hidden="true">
-      <g stroke="#1f4fd1" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="60" cy="40" r="12"/><path d="M60 52v34M60 86l-14 26M60 86l14 26M60 62l-18 14M60 62l26-20M86 42l14-26"/></g>
-      <g stroke="#e0352b" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="160" cy="40" r="12"/><path d="M160 52v34M160 86l-14 26M160 86l14 26M160 62l18 14M160 62l-22 6"/><path d="M134 50q-8 18 4 34"/></g>
-      <text x="110" y="70" text-anchor="middle" font-family="Gochi Hand" font-size="26" fill="#232323">vs</text>
-    </svg>
-    <p>Penna blu contro penna rossa. Abbatti il re nemico o fai più corone in 3 minuti.</p>
-    <p class="small">L'inchiostro si ricarica da solo: ogni carta costa qualche goccia.</p>
-    <button class="btn" id="go">Gioca!</button>
+    <div class="arenaCard" id="arenaCard"></div>
+    <button class="btn big" id="go">Battaglia!</button>
+    <div class="row"><button class="btn2" id="openDeck">Mazzo</button><button class="btn2" id="openArenas">Arene</button></div>
+    <div class="mini" id="miniDeck" aria-label="Il tuo mazzo"></div>
+  </div>
+  <div class="over screen" id="deckScr" hidden>
+    <h2>Il tuo mazzo <span id="deckCount"></span></h2>
+    <div class="mini" id="slots"></div>
+    <p class="small" id="deckMsg">Tocca una carta per metterla o toglierla dal mazzo. Servono 6 carte.</p>
+    <div class="coll" id="coll"></div>
+    <button class="btn" id="deckDone">Fatto</button>
+  </div>
+  <div class="over screen" id="arenaScr" hidden>
+    <h2>Arene</h2>
+    <p class="small">Vinci battaglie per riempire barattoli d'inchiostro e salire di arena.</p>
+    <div class="arenaList" id="arenaList"></div>
+    <button class="btn" id="arenaDone">Indietro</button>
+    <button class="cheat" id="cheat">Modalità prova: +100 barattoli</button>
   </div>
   <div class="over" id="end" hidden>
     <h1 id="res">Vittoria!</h1>
     <p id="resTxt"></p>
-    <button class="btn" id="again">Rivincita</button>
+    <div class="gain" id="gain"></div>
+    <p class="unlock" id="unlock" hidden></p>
+    <div class="row"><button class="btn2" id="toMenu">Menu</button><button class="btn" id="again">Rivincita</button></div>
   </div>
 </div>
 
@@ -122,10 +180,28 @@ const CARDS={
   banda:{n:'Banda',c:4,hp:95,dmg:30,rate:.9,rng:14,spd:42,cnt:4,k:'mini',sz:.72}
 };
 const KEYS=Object.keys(CARDS);
+const DESC={ninja:'Velocissimo, ma con poca vita.',arco:'Due arcieri che tirano da lontano.',cavaliere:'Scudo e spada: incassa tantissimo.',bomba:'Bombe che colpiscono un\'area.',banda:'Quattro mini-stickman insieme.',mago:'Palle magiche ad area: ZAP!',gigante:'Enorme, con la clava. Solo torri.',pollo:'Cavalca un pollo veloce. Coccodè!',catapulta:'Sassi da lontanissimo contro le torri.'};
+const UNLOCK={pollo:1,catapulta:2};
+const ARENAS=[
+  {n:'Quaderno a quadretti',need:0,bg:'#fbf8ef',grid:'sq',gc:'#d6e4f4',river:'rgba(80,170,230,.35)',rl:'rgba(40,120,200,.5)',bridge:'#e9d9b8',riv:'un tratto di pennarello'},
+  {n:'Quaderno a righe',need:100,bg:'#fdfcf6',grid:'lines',gc:'#c3d6f0',margin:'#f0a0a0',river:'rgba(150,95,50,.38)',rl:'rgba(100,60,30,.5)',bridge:'#f3efe4',riv:'una macchia di caffè'},
+  {n:'Diario rosa',need:250,bg:'#fff1f5',grid:'dots',gc:'#efafc2',river:'rgba(190,120,230,.32)',rl:'rgba(150,70,200,.5)',bridge:'#fde2ea',riv:'una striscia di colla glitterata',glitter:1},
+  {n:'Carta da pacchi',need:500,bg:'#dcbf93',grid:'fibers',gc:'rgba(120,80,35,.22)',river:'rgba(70,150,220,.4)',rl:'rgba(30,90,170,.5)',bridge:'#f2e6c8',riv:'una striscia di nastro adesivo'}
+];
+const JAR='<svg class="jar" viewBox="0 0 24 28" aria-hidden="true"><rect x="6.5" y="1.5" width="11" height="4.5" rx="1.2" fill="#8a5a2b" stroke="#232323" stroke-width="1.2"/><path d="M5 7h14v15.5a3.5 3.5 0 0 1-3.5 3.5h-7A3.5 3.5 0 0 1 5 22.5z" fill="#eef3fb" stroke="#232323" stroke-width="1.6"/><path d="M6.6 12.5h10.8v10a2 2 0 0 1-2 2H8.6a2 2 0 0 1-2-2z" fill="#22305e"/><rect x="8.5" y="14.5" width="7" height="4.5" rx="1" fill="#fff"/></svg>';
+const SAVEKEY='stickman-royale-v1';
+let save={jars:0,deck:['ninja','arco','cavaliere','bomba','mago','gigante']};
+try{const o=JSON.parse(localStorage.getItem(SAVEKEY)||'null');if(o&&typeof o.jars==='number'&&Array.isArray(o.deck))save={jars:Math.max(0,o.jars|0),deck:o.deck.filter(k=>CARDS[k])}}catch(e){}
+const persist=()=>{try{localStorage.setItem(SAVEKEY,JSON.stringify(save))}catch(e){}};
+const arenaOf=j=>{let i=0;ARENAS.forEach((a,k)=>{if(j>=a.need)i=k});return i};
+const isUnlocked=(k,ai=arenaOf(save.jars))=>(UNLOCK[k]||0)<=ai;
+function fixDeck(){save.deck=[...new Set(save.deck)].filter(k=>isUnlocked(k)).slice(0,6);for(const k of KEYS)if(save.deck.length<6&&isUnlocked(k)&&!save.deck.includes(k))save.deck.push(k)}
+fixDeck();
 const CALM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const bump=v=>{if(!CALM)shake=Math.max(shake,v)};
 const $=id=>document.getElementById(id);
 const cv=$('cv'),ctx=cv.getContext('2d'),stage=$('stage');
+const FIB=Array.from({length:140},(_,i)=>{const r=n=>{const x=Math.sin(i*12.9898+n*78.233)*43758.5453;return x-Math.floor(x)};return [r(1)*360,r(2)*640,(r(3)-.5)*1.2,6+r(4)*14]});
 let shake=0,corpses=[],newCard=-1,looping=false,scale=1,ents=[],projs=[],fx=[],G=null,sel=-1,last=0,running=false;
 
 function fit(){
@@ -147,8 +223,9 @@ function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;
 function newGame(){
   ents=[tower(1,80,540,0),tower(1,280,540,0),tower(1,180,604,1),tower(0,80,100,0),tower(0,280,100,0),tower(0,180,62,1)];
   projs=[];fx=[];corpses=[];shake=0;sel=-1;newCard=-1;
-  const deck=shuffle(KEYS.slice());
-  G={t:180,el:[5,5],crowns:[0,0],hand:deck.slice(0,4),queue:deck.slice(4),aiT:3,aiDeck:shuffle(KEYS.slice()),over:false};
+  const deck=shuffle(save.deck.slice());
+  const ar=arenaOf(save.jars);
+  G={t:180,el:[5,5],crowns:[0,0],hand:deck.slice(0,4),queue:deck.slice(4),aiT:3,arena:ar,aiDeck:shuffle(KEYS.filter(k=>isUnlocked(k,ar))).slice(0,6),over:false};
   renderHand();
 }
 
@@ -263,7 +340,7 @@ function hit(t,dmg,team,src){
 }
 function ai(dt){
   G.aiT-=dt;if(G.aiT>0)return;
-  G.aiT=1+Math.random()*1.5;
+  G.aiT=(1+Math.random()*1.5)*(1-G.arena*.12);
   const threats=ents.filter(e=>!e.tower&&e.team===1&&e.hp>0&&e.y<RIVER+70);
   const hand=G.aiDeck.slice(0,4);
   const can=hand.filter(k=>CARDS[k].c<=G.el[0]);
@@ -274,7 +351,7 @@ function ai(dt){
     key=can.filter(k=>!CARDS[k].bOnly)[0];if(!key)return;
     x=th.x+(Math.random()*30-15);y=Math.min(RIVER-30,Math.max(60,th.y-50));
   }else{
-    if(G.el[0]<7&&Math.random()<.7)return;
+    if(G.el[0]<7-G.arena*.7&&Math.random()<.7-G.arena*.1)return;
     key=can[Math.random()*can.length|0];
     const lane=ents.filter(e=>e.tower&&!e.king&&e.team===1&&e.hp>0).sort((a,b)=>a.hp-b.hp)[0];
     x=(lane?lane.x:BRIDGES[Math.random()*2|0])+(Math.random()*30-15);
@@ -290,26 +367,35 @@ function finish(){
   $('res').textContent=b>r?'Vittoria!':b<r?'Sconfitta…':'Pareggio';
   $('res').style.color=b>r?BLUE:b<r?RED:INK;
   $('resTxt').textContent=`Corone: tu ${b}, rosso ${r}. `+(b>r?'La penna blu vince la ricreazione.':b<r?'La penna rossa ti ha corretto il compito.':'Nessuno cede il quaderno.');
+  const before=arenaOf(save.jars),delta=b>r?30:b<r?-Math.min(15,save.jars):5;
+  save.jars+=delta;const after=arenaOf(save.jars);
+  $('gain').innerHTML=JAR+(delta>=0?'+':'')+delta;
+  const un=$('unlock');
+  if(after>before){const nk=KEYS.find(k=>UNLOCK[k]===after);un.textContent=`Nuova arena: ${ARENAS[after].n}!`+(nk?` Hai sbloccato ${CARDS[nk].n}.`:'');un.hidden=false}else un.hidden=true;
+  fixDeck();persist();
   setTimeout(()=>{$('end').hidden=false},700);
 }
 
 // ---------- disegno ----------
 function paper(){
-  ctx.fillStyle='#fbf8ef';ctx.fillRect(-12,-12,W+24,H+24);
-  ctx.strokeStyle='#d6e4f4';ctx.lineWidth=1;ctx.beginPath();
-  for(let x=0;x<=W;x+=20){ctx.moveTo(x+.5,0);ctx.lineTo(x+.5,H)}
-  for(let y=0;y<=H;y+=20){ctx.moveTo(0,y+.5);ctx.lineTo(W,y+.5)}
-  ctx.stroke();
+  const A=ARENAS[G?G.arena:0];
+  ctx.fillStyle=A.bg;ctx.fillRect(-12,-12,W+24,H+24);
+  ctx.strokeStyle=A.gc;ctx.fillStyle=A.gc;ctx.lineWidth=1;ctx.beginPath();
+  if(A.grid==='sq'){for(let x=0;x<=W;x+=20){ctx.moveTo(x+.5,0);ctx.lineTo(x+.5,H)}for(let y=0;y<=H;y+=20){ctx.moveTo(0,y+.5);ctx.lineTo(W,y+.5)}ctx.stroke()}
+  else if(A.grid==='lines'){for(let y=24;y<=H;y+=24){ctx.moveTo(0,y+.5);ctx.lineTo(W,y+.5)}ctx.stroke();ctx.strokeStyle=A.margin;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(36,0);ctx.lineTo(36,H);ctx.stroke()}
+  else if(A.grid==='dots'){for(let x=10;x<W;x+=20)for(let y=10;y<H;y+=20){ctx.moveTo(x+1.3,y);ctx.arc(x,y,1.3,0,7)}ctx.fill()}
+  else{for(const f of FIB){ctx.moveTo(f[0],f[1]);ctx.lineTo(f[0]+Math.cos(f[2])*f[3],f[1]+Math.sin(f[2])*f[3])}ctx.stroke()}
   if(sel>=0){ctx.fillStyle='rgba(224,53,43,.07)';ctx.fillRect(0,0,W,RIVER+24);
     ctx.fillStyle='rgba(31,79,209,.07)';ctx.fillRect(0,RIVER+24,W,H)}
   // fiume a pennarello
-  ctx.fillStyle='rgba(80,170,230,.35)';ctx.beginPath();ctx.moveTo(0,RIVER-14);
+  ctx.fillStyle=A.river;ctx.beginPath();ctx.moveTo(0,RIVER-14);
   for(let x=0;x<=W;x+=20)ctx.lineTo(x,RIVER-14+Math.sin(x*.08)*3);
   for(let x=W;x>=0;x-=20)ctx.lineTo(x,RIVER+14+Math.sin(x*.08+1)*3);ctx.fill();
-  ctx.strokeStyle='rgba(40,120,200,.5)';ctx.lineWidth=1.5;
+  ctx.strokeStyle=A.rl;ctx.lineWidth=1.5;
   for(let i=0;i<3;i++){ctx.beginPath();for(let x=0;x<=W;x+=10)ctx.lineTo(x,RIVER-6+i*6+Math.sin(x*.15+i+performance.now()/600)*1.5);ctx.stroke()}
+  if(A.glitter){const tt=performance.now()/400;for(let i=0;i<14;i++){const gx=(i*53+tt*6)%W,gy=RIVER-10+((i*37)%20);ctx.fillStyle=i%2?'#fff':'#f4c430';ctx.globalAlpha=.5+.5*Math.sin(tt+i);star(gx,gy,2.2)}ctx.globalAlpha=1}
   for(const bx of BRIDGES){
-    ctx.fillStyle='#e9d9b8';ctx.strokeStyle=INK;ctx.lineWidth=2;
+    ctx.fillStyle=A.bridge;ctx.strokeStyle=INK;ctx.lineWidth=2;
     ctx.beginPath();ctx.rect(bx-18,RIVER-20,36,40);ctx.fill();ctx.stroke();
     ctx.lineWidth=1;for(let y=RIVER-14;y<RIVER+20;y+=8){ctx.beginPath();ctx.moveTo(bx-18,y);ctx.lineTo(bx+18,y);ctx.stroke()}
   }
@@ -520,6 +606,7 @@ function draw(){
     else if(f.type==='debris'){ctx.globalAlpha=Math.min(1,f.t*2);ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.rot);ctx.fillStyle='#fff';ctx.strokeStyle=f.team?BLUE:RED;ctx.lineWidth=1.4;ctx.fillRect(-4,-3,8,6);ctx.strokeRect(-4,-3,8,6);ctx.restore()}
     else if(f.type==='feather'){ctx.globalAlpha=Math.min(1,f.t);ctx.save();ctx.translate(f.x,f.y);ctx.rotate(Math.sin(f.rot)*.8);ctx.fillStyle='#fff';ctx.strokeStyle=INK;ctx.lineWidth=.8;ctx.beginPath();ctx.ellipse(0,0,4.5,1.6,0,0,7);ctx.fill();ctx.stroke();ctx.restore()}
     else if(f.type==='fly'){ctx.globalAlpha=Math.min(1,f.t*1.5);ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.rot);stick(ctx,0,10,.9,f.team?BLUE:RED,0,f.king?'king':'bow',1,0,false);ctx.restore();ctx.globalAlpha=Math.min(1,f.t*1.5);ctx.font='14px "Gochi Hand"';ctx.fillStyle=INK;ctx.fillText('aaah!',f.x+10,f.y-22)}
+    else if(f.type==='banner'){ctx.globalAlpha=Math.min(1,f.t*2,(2.4-f.t)*4);ctx.fillStyle='#fff';ctx.strokeStyle=INK;ctx.lineWidth=2;ctx.save();ctx.translate(W/2,RIVER+60);ctx.rotate(-.04);ctx.beginPath();ctx.roundRect(-130,-30,260,60,[14,8,16,10]);ctx.fill();ctx.stroke();ctx.fillStyle=INK;ctx.font='26px "Gochi Hand"';ctx.fillText(f.v,0,-3);ctx.font='15px "Patrick Hand"';ctx.fillStyle='#555';ctx.fillText(f.v2,0,19);ctx.restore()}
     else if(f.type==='spawn'){ctx.globalAlpha=k*2;ctx.strokeStyle=f.team?BLUE:RED;ctx.setLineDash([4,4]);ctx.lineWidth=2;ctx.beginPath();ctx.arc(f.x,f.y,22,0,7);ctx.stroke();ctx.setLineDash([])}
     ctx.globalAlpha=1;
   }
@@ -587,12 +674,68 @@ function loop(ts){
   if(running||fx.length)requestAnimationFrame(loop);else looping=false;
 }
 function kick(){if(!looping){looping=true;last=performance.now();requestAnimationFrame(loop)}}
+function arenaPic(a){
+  const pat=a.grid==='sq'?`linear-gradient(${a.gc} 1px,transparent 1px) 0 0/10px 10px,linear-gradient(90deg,${a.gc} 1px,transparent 1px) 0 0/10px 10px`:
+    a.grid==='lines'?`linear-gradient(90deg,transparent 14px,${a.margin} 14px 15.5px,transparent 15.5px),linear-gradient(transparent 11px,${a.gc} 11px 12px) 0 0/100% 12px`:
+    a.grid==='dots'?`radial-gradient(${a.gc} 1.3px,transparent 1.6px) 0 0/10px 10px`:`repeating-linear-gradient(75deg,${a.gc} 0 1px,transparent 1px 9px)`;
+  const T=(x,y,c,k)=>`<g transform="translate(${x} ${y})" stroke="${c}" stroke-width="1.6" fill="#fff"><path d="M-${k?7:5} 8V-6h${k?14:10}V8z"/><path d="M-${k?7:5} -6v-3h3v3h${k?2.7:1}v-3h3v3h${k?2.6:1}v-3h3v3" fill="none"/></g>`;
+  return `<div class="pic" style="background:${pat},${a.bg}"><svg viewBox="0 0 100 120" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+  <path d="M0 54q25 -4 50 0t50 0v12q-25 4 -50 0t-50 0z" fill="${a.river}"/>
+  <rect x="17" y="52" width="12" height="16" fill="${a.bridge}" stroke="#232323" stroke-width="1"/><rect x="71" y="52" width="12" height="16" fill="${a.bridge}" stroke="#232323" stroke-width="1"/>
+  ${T(23,26,RED)}${T(77,26,RED)}${T(50,12,RED,1)}${T(23,94,BLUE)}${T(77,94,BLUE)}${T(50,108,BLUE,1)}</svg></div>`;
+}
+const iconSVG=(k,w)=>`<svg viewBox="0 0 60 64" fill="none" stroke="${BLUE}" stroke-width="3" stroke-linecap="round" aria-hidden="true">${ICON[CARDS[k].k]}</svg>`;
+function miniDeck(el){el.innerHTML=Array.from({length:6},(_,i)=>{const k=save.deck[i];return k?`<div title="${CARDS[k].n}"><span class="cost">${CARDS[k].c}</span>${iconSVG(k)}</div>`:'<div class="empty"></div>'}).join('')}
+function renderMenu(){
+  const ai=arenaOf(save.jars),a=ARENAS[ai],nx=ARENAS[ai+1];
+  $('jars').textContent=save.jars;
+  const nk=nx&&KEYS.find(k=>UNLOCK[k]===ai+1);
+  const pct=nx?Math.round((save.jars-a.need)/(nx.need-a.need)*100):100;
+  $('arenaCard').innerHTML=arenaPic(a)+`<div class="info"><span class="small">Arena ${ai+1}</span><br><b>${a.n}</b>
+    <div class="prog" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>
+    <span class="small">${nx?`${save.jars} / ${nx.need} barattoli per l'Arena ${ai+2}`+(nk?`: sblocca ${CARDS[nk].n}`:''):'Arena più alta raggiunta!'}</span></div>`;
+  miniDeck($('miniDeck'));
+}
+function show(id){for(const x of ['menu','deckScr','arenaScr','end'])$(x).hidden=x!==id}
+function renderDeck(){
+  $('deckCount').textContent=save.deck.length+'/6';
+  miniDeck($('slots'));
+  $('coll').innerHTML=KEYS.map(k=>{const c=CARDS[k],un=isUnlocked(k),inn=save.deck.includes(k);
+    return `<button class="tile${inn?' in':''}${un?'':' lock'}" data-k="${k}" aria-pressed="${inn}"><span class="cost">${c.c}</span>${iconSVG(k)}<span class="nm">${c.n}</span><span class="ds">${DESC[k]}</span>`+
+      (un?`<span class="st">Vita ${c.hp*c.cnt} · Danno ${c.dmg}</span>`:`<span class="lk">Arena ${UNLOCK[k]+1} (${ARENAS[UNLOCK[k]].need} barattoli)</span>`)+`</button>`}).join('');
+}
+$('coll').addEventListener('click',e=>{
+  const t=e.target.closest('.tile');if(!t)return;const k=t.dataset.k;
+  const nope=m=>{$('deckMsg').textContent=m;t.classList.remove('shake');void t.offsetWidth;t.classList.add('shake')};
+  if(!isUnlocked(k))return nope(`${CARDS[k].n} si sblocca nell'Arena ${UNLOCK[k]+1}.`);
+  if(save.deck.includes(k))save.deck=save.deck.filter(x=>x!==k);
+  else if(save.deck.length>=6)return nope('Il mazzo è pieno: togli prima una carta.');
+  else save.deck.push(k);
+  $('deckMsg').textContent=save.deck.length<6?`Scegli ancora ${6-save.deck.length} ${6-save.deck.length===1?'carta':'carte'}.`:'Mazzo pronto!';
+  persist();renderDeck();
+});
+$('deckDone').addEventListener('click',()=>{if(save.deck.length<6){$('deckMsg').textContent=`Servono 6 carte: ne mancano ${6-save.deck.length}.`;return}renderMenu();show('menu')});
+function renderArenas(){
+  const cur=arenaOf(save.jars);
+  $('arenaList').innerHTML=ARENAS.map((a,i)=>{const nk=KEYS.find(k=>UNLOCK[k]===i);
+    return `<div class="arow${i>cur?' lock':''}">${arenaPic(a)}<div class="t"><span class="small">Arena ${i+1} · ${a.need} barattoli</span><br><b>${a.n}</b><br><span class="small">Il fiume è ${a.riv}.${nk?` Sblocca: ${CARDS[nk].n}.`:i?' Nemico più furbo.':''}</span><br>
+      <span class="tag${i===cur?' cur':i>cur?' lk':''}">${i===cur?'Sei qui':i>cur?'Bloccata':'Sbloccata'}</span></div></div>`}).join('');
+}
+$('openDeck').addEventListener('click',()=>{renderDeck();show('deckScr')});
+$('openArenas').addEventListener('click',()=>{renderArenas();show('arenaScr')});
+$('arenaDone').addEventListener('click',()=>{renderMenu();show('menu')});
+$('cheat').addEventListener('click',()=>{save.jars+=100;fixDeck();persist();renderArenas()});
+$('toMenu').addEventListener('click',()=>{renderMenu();show('menu')});
+document.querySelectorAll('.jarI').forEach(e=>e.innerHTML=JAR);
 function start(){
-  newGame();$('start').hidden=true;$('end').hidden=true;
-  $('tip').textContent='Scegli una carta, poi tocca la tua metà del foglio';setTimeout(()=>{if(sel<0)$('tip').textContent=''},5000);
+  if(save.deck.length<6){renderDeck();show('deckScr');return}
+  newGame();show(null);
+  fx.push({t:2.4,type:'banner',x:0,y:0,v:`Arena ${G.arena+1}`,v2:ARENAS[G.arena].n});
+  $('tip').textContent='';setTimeout(()=>{if(sel<0&&running)$('tip').textContent='Scegli una carta, poi tocca la tua metà del foglio'},2400);setTimeout(()=>{if(sel<0)$('tip').textContent=''},7500);
   running=true;last=performance.now();fit();if(!looping){looping=true;requestAnimationFrame(loop)}
 }
 $('go').addEventListener('click',start);
+renderMenu();
 $('again').addEventListener('click',start);
 newGame();fit();
 if(document.fonts)document.fonts.ready.then(()=>{if(!running)draw()});
