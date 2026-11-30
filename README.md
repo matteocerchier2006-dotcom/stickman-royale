@@ -18,8 +18,8 @@ Un gioco per telefono in stile Clash Royale, disegnato a penna su un quaderno a 
 | Arena | Barattoli | Foglio | Sblocca |
 |---|---|---|---|
 | 1 | 0 | Quaderno a quadretti | — |
-| 2 | 100 | Quaderno a righe (fiume di caffè) | Cavalpollo, Aeroplanino |
-| 3 | 250 | Diario rosa (colla glitterata) | Catapulta, Temperino |
+| 2 | 100 | Quaderno a righe (fiume di caffè) | Cavalpollo, Cavaliere corazzato |
+| 3 | 250 | Diario rosa (colla glitterata) | Catapulta, Drago |
 | 4 | 500 | Carta da pacchi | Nemico più furbo |
 
 I progressi restano salvati nel browser. Nella schermata Arene c'è una "Modalità prova" che regala 100 barattoli e un forziere pronto, per provare arene e forzieri.
@@ -28,18 +28,22 @@ I progressi restano salvati nel browser. Nella schermata Arene c'è una "Modalit
 
 | Carta | Inchiostro | Cosa fa |
 |---|---|---|
-| Ninja | 2 | Velocissimo, poca vita |
-| Gomma | 3 | Magia: cancella i nemici in un'area, ovunque sul campo |
-| Aeroplanino | 3 | Vola sopra il fiume; solo chi tira da lontano lo può colpire (Arena 2) |
 | Arcieri | 3 | Due arcieri che tirano da lontano |
-| Cavaliere | 4 | Elmo, scudo e spada: molto resistente |
-| Cavalpollo | 4 | Stickman con la spada a cavallo di un pollo. Coccodè! |
+| Cavaliere | 4 | Elmo, scudo e spada |
+| Vichingo | 4 | Elmo a corna, scudo rotondo e una grossa ascia |
 | Bombarolo | 4 | Lancia bombe che fanno danno ad area |
 | Banda | 4 | Quattro mini-stickman |
+| Cavalpollo | 4 | Stickman con la spada a cavallo di un pollo (Arena 2) |
+| Squadrone | 5 | Quattro soldati con elmo e spada |
 | Mago | 5 | Palle magiche ad area ("ZAP!") |
-| Catapulta | 5 | Lancia sassi da lontano, solo contro le torri |
-| Temperino | 4 | Gira su se stesso e colpisce tutti quelli vicini (Arena 3) |
+| Cavaliere corazzato | 5 | Armatura completa: subisce il 25% di danni in meno (Arena 2) |
+| Catapulta | 5 | Lancia sassi contro le torri (Arena 3) |
+| Drago | 5 | Vola sopra il fiume e sputa palle di fuoco ad area (Arena 3) |
 | Gigante | 6 | Enorme, con la clava: attacca solo le torri |
+
+### Animazioni di morte
+
+Ogni personaggio muore a modo suo: il Cavaliere perde elmo e spada, al Vichingo vola via l'elmo e l'ascia si pianta per terra, il Corazzato perde l'armatura e l'omino dentro scappa gridando "aiuto!", il Gigante cade come un albero, il Mago svanisce in scintille lasciando il cappello, all'Arciere si spezza l'arco, il Bombarolo salta in aria con la sua bomba, la Banda viene cancellata a penna, il pollo scappa e il cavaliere cade, la Catapulta va in pezzi e il Drago precipita a pancia in su.
 
 ## Torri
 
@@ -67,7 +71,7 @@ Dal menu: **Modalità test (per trovare problemi)**. Un campo di prova dove:
 - vedi i **raggi** di torri e truppe e le **linee dei bersagli** (chi sta mirando a chi);
 - tocchi una truppa o una torre per vederne **vita, stato, bersaglio, raggio e posizione**;
 - usi **inchiostro infinito**, **torri invincibili**, **ripara torri** e **pulisci campo**;
-- lanci i **test automatici** (carte, raggio delle torri, ponti, volanti, Gomma, Temperino, battaglia caotica di 90 secondi);
+- lanci i **test automatici** (carte, raggio delle torri, ponti, Drago, armatura, animazioni di morte, battaglia caotica di 90 secondi);
 - leggi il registro degli **errori** e lo copi con un tasto.
 
 ## Suoni
